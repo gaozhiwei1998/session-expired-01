@@ -1,6 +1,14 @@
 """Entry for make.fun competition u-azazex-your-session-has-expired-the-one-line-6bbcc24e.
 
 Writes one painful session-expired line to /output/entry.txt (gate: 199 characters).
+
+Why this line: the pain is never the login itself, it is everything
+the login throws away. The deleted form is the wound everyone
+recognises, typed twice and trusted once. Proving you are human
+to a machine that forgot you is the absurd final step. The notice
+stays polite on the surface, which makes the cruelty underneath
+funnier. It reads like a real system message that finally stopped
+pretending to be sorry.
 """
 import os
 
